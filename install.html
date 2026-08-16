@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Как установить сборку Paranoidal для Factorio.">
+  <title>Установка — Paranoidal</title><link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36"><span>PARANOIDAL</span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button><nav id="site-nav" class="site-nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a class="active" href="install.html">Установка</a><span class="nav-services"><a class="nav-service" href="discord/">Discord <span aria-hidden="true">↗</span></a><a class="nav-service" href="https://github.com/FactorioParanoidal/ParanoidalModpack">GitHub <span aria-hidden="true">↗</span></a></span></nav></div></header>
+  <main class="shell install-page">
+    <div class="page-intro"><p class="eyebrow">02 / Запуск</p><h1>Установка<br><em>сборки.</em></h1><p>Выберите версию Factorio, затем используйте подходящий способ установки Paranoidal.</p></div>
+
+    <div class="version-switch">
+      <input class="version-radio" type="radio" name="factorio-version" id="version-2" checked>
+      <input class="version-radio" type="radio" name="factorio-version" id="version-1">
+      <div class="version-tabs" aria-label="Версия Factorio">
+        <label class="version-tab" for="version-2">Factorio 2.0</label>
+        <label class="version-tab" for="version-1">Factorio 1.1</label>
+      </div>
+
+      <div class="version-panels">
+        <section id="panel-factorio-2" class="version-panel version-panel-2">
+          <div class="version-content">
+            <div>
+              <div class="legacy-intro">
+                <div><p class="eyebrow">Factorio 2.0</p><h2>Ручная установка.</h2></div>
+                <p>Актуальная версия сборки устанавливается из репозитория и требует чистой папки модов.</p>
+              </div>
+
+              <section class="install-method single-method">
+                <div class="method-heading"><span>01</span><div><p class="eyebrow">Factorio 2.0</p><h2>Из GitHub</h2><p>Последовательная установка актуальной версии Paranoidal.</p></div></div>
+                <div class="steps compact-steps">
+                  <article class="step"><span>01</span><div><h3>Подготовьте Factorio</h3><p>Установите Factorio <strong>2.0.77</strong> или новее.</p></div></article>
+                  <article class="step"><span>02</span><div><h3>Скачайте сборку</h3><p>Откройте <a href="https://github.com/FactorioParanoidal/ParanoidalModpack">репозиторий на GitHub</a> и скачайте актуальную ветку через <b>Code → Download ZIP</b> или клонируйте её через Git.</p><div class="source-actions"><a class="button button-primary" href="https://github.com/FactorioParanoidal/ParanoidalModpack">Открыть GitHub <span>↗</span></a></div></div></article>
+                  <article class="step"><span>03</span><div><h3>Перенесите моды</h3><p>Распакуйте архив и поместите <strong>содержимое папки mods</strong> в папку модов Factorio: <code>%Appdata%/Factorio/mods</code>.</p></div></article>
+                  <article class="step"><span>04</span><div><h3>Отключите несовместимые DLC</h3><p>При первом запуске отключите <strong>Space Age</strong> и <strong>Quality</strong>, если игра предложит это сделать.</p></div></article>
+                  <article class="step"><span>05</span><div><h3>Начните с рекомендаций</h3><p>Перед новой игрой прочитайте <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/master/docs/Recommendations.md">рекомендации</a>: сборка не рассчитана на новичков и требует времени.</p></div></article>
+                </div>
+              </section>
+            </div>
+            <aside class="install-aside"><p class="eyebrow">Важно</p><h2>Не обновляйте моды.</h2><p>Сборка адаптирована как единое целое. Самостоятельное обновление отдельных модов нарушит совместимость.</p></aside>
+          </div>
+        </section>
+
+        <section id="panel-factorio-1" class="version-panel version-panel-1">
+          <div class="version-content">
+            <div>
+              <div class="legacy-intro">
+                <div><p class="eyebrow">Factorio 1.1</p><h2>Выберите способ.</h2></div>
+                <p>Установщик проще и стабильнее. Ручная установка подойдет, если нужны более новые изменения сборки.</p>
+              </div>
+
+              <section class="install-method">
+                <div class="method-heading"><span>01</span><div><p class="eyebrow">Стабильная версия</p><h2>Установщик</h2><p>Готовая сборка из раздачи RuTracker. В ней может быть не самая последняя версия Paranoidal.</p></div></div>
+                <div class="steps compact-steps">
+                  <article class="step"><span>01</span><div><h3>Скачайте раздачу</h3><p>Откройте страницу Paranoidal на RuTracker и скачайте установщик.</p><div class="source-actions"><a class="button button-primary" href="https://rutracker.org/forum/viewtopic.php?t=5612345">Открыть RuTracker <span>↗</span></a></div></div></article>
+                  <article class="step"><span>02</span><div><h3>Запустите установщик</h3><p>Установите готовую сборку, следуя шагам скачанного установщика.</p></div></article>
+                  <article class="step"><span>03</span><div><h3>Играйте</h3><p>Перед стартом ознакомьтесь с <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/factorio1.1/docs/Recommendations.md">рекомендациями</a> и <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/factorio1.1/docs/FAQ.md">FAQ</a>.</p></div></article>
+                </div>
+              </section>
+
+              <section class="install-method">
+                <div class="method-heading"><span>02</span><div><p class="eyebrow">Более новая версия</p><h2>Ручная установка</h2><p>Позволяет выбрать релиз или получить последние изменения из ветки Factorio 1.1.</p></div></div>
+                <div class="steps compact-steps">
+                  <article class="step"><span>01</span><div><h3>Подготовьте игру</h3><p>Установите Factorio <strong>1.1.100</strong> или новее. Factorio 2.0 и Space Age с этой версией сборки несовместимы.</p></div></article>
+                  <article class="step"><span>02</span><div><h3>Удалите старые моды</h3><p>Очистите папку модов Factorio перед установкой сборки.</p></div></article>
+                  <article class="step"><span>03</span><div><h3>Загрузите сборку</h3><p>Для проверенной версии скачайте исходный код последнего релиза. Для самых свежих изменений скачайте ветку <code>factorio1.1</code> или клонируйте ее через Git.</p><div class="source-actions"><a class="button button-primary" href="https://github.com/FactorioParanoidal/ParanoidalModpack/releases">Открыть релизы <span>↗</span></a><a class="button button-secondary" href="https://github.com/FactorioParanoidal/ParanoidalModpack/tree/factorio1.1">Последний коммит <span>↗</span></a></div><p class="step-note">Последний коммит может содержать ошибки или незавершенные изменения. При клонировании ознакомьтесь с <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/factorio1.1/docs/Working-With-Git.md#crlf">работой с Git</a>.</p></div></article>
+                  <article class="step"><span>04</span><div><h3>Перенесите моды</h3><p>Распакуйте архив и поместите <strong>содержимое папки mods</strong> в <code>%Appdata%/Factorio/mods</code> или папку <code>mods</code> рядом с <code>Factorio.exe</code>. Остальные папки для запуска не нужны.</p></div></article>
+                  <article class="step"><span>05</span><div><h3>Играйте</h3><p>Перед стартом ознакомьтесь с <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/factorio1.1/docs/Recommendations.md">рекомендациями</a> и <a href="https://github.com/FactorioParanoidal/ParanoidalModpack/blob/factorio1.1/docs/FAQ.md">FAQ</a>.</p></div></article>
+                </div>
+              </section>
+            </div>
+            <aside class="install-aside"><p class="eyebrow">Важно</p><h2>Не обновляйте моды.</h2><p>Сборка адаптирована как единое целое. Самостоятельное обновление отдельных модов нарушит совместимость.</p></aside>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><span>PARANOIDAL / INSTALLATION</span><a href="https://github.com/FactorioParanoidal/ParanoidalModpack">GitHub ↗</a></div></footer><script src="script.js"></script>
+</body>
+</html>
